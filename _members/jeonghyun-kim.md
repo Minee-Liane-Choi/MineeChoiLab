@@ -2,6 +2,7 @@
 name: Jeonghyun Kim
 image: images/team/brepair/jeonghyun-kim.jpg
 role: mhd
+joined: "2025-03"
 links:
   email:
   orcid:

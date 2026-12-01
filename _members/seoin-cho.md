@@ -2,6 +2,7 @@
 name: Seoin Cho
 image: images/team/brepair/seoin-cho.jpg
 role: ug
+joined: "2024-03"
 links:
   email:
   orcid:

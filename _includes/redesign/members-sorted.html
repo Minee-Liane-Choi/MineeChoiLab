@@ -1,0 +1,25 @@
+{%- comment -%}
+  Sets ms_people: the members whose role is one of include.roles ("a|b|c"), longest-serving
+  first, by the front matter `joined` ("YYYY-MM"; a year alone counts as January).
+  Members who started in the same month keep the role order, then the file name.
+  Members without `joined` come last.
+{%- endcomment -%}
+{%- assign ms_roles = include.roles | split: "|" -%}
+{%- assign ms_keys = "" | split: "" -%}
+{%- for ms_r in ms_roles -%}
+  {%- assign ms_role_no = forloop.index0 -%}
+  {%- assign ms_found = site.members | where: "role", ms_r -%}
+  {%- for ms_m in ms_found -%}
+    {%- assign ms_j = ms_m.joined | default: "9999-99" | append: "" -%}
+    {%- if ms_j.size == 4 -%}{%- assign ms_j = ms_j | append: "-00" -%}{%- endif -%}
+    {%- capture ms_key -%}{{ ms_j }}|{{ ms_role_no }}|{{ ms_m.url }}{%- endcapture -%}
+    {%- assign ms_keys = ms_keys | push: ms_key -%}
+  {%- endfor -%}
+{%- endfor -%}
+{%- assign ms_keys = ms_keys | sort -%}
+{%- assign ms_people = "" | split: "" -%}
+{%- for ms_k in ms_keys -%}
+  {%- assign ms_url = ms_k | split: "|" | last -%}
+  {%- assign ms_doc = site.members | where: "url", ms_url | first -%}
+  {%- assign ms_people = ms_people | push: ms_doc -%}
+{%- endfor -%}

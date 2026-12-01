@@ -16,6 +16,12 @@ ko:
     address: 34141 대전광역시 유성구 대학로 291 KAIST W13 (Meta Convergence Building) 5층
     dept: KAIST 뇌인지과학과
     old_site: 이전 홈페이지
+  member:
+    research: 연구
+    projects: 진행 중인 프로젝트
+    publications: 논문
+    presentations: 학회 발표
+    education: 학력
   doc:
     newsletter: 연구실 뉴스레터
     back_members: 구성원 목록
@@ -36,7 +42,6 @@ ko:
     prev_news: 이전 소식
     next_news: 다음 소식
     slide_organoid: 배양 중인 오가노이드
-    slide_team: BRØ1 연구실 구성원
     research_lead: 환자 유래 역분화 줄기세포(hiPSC)를 뇌세포와 뇌 오가노이드로 분화시켜 환자 개개인의 병태생리학적 특징을 분석하고, 이를 인공지능과 결합하여 환자 맞춤형 치료제를 예측하는 전임상 테스트베드를 개발합니다.
     pipeline:
       - title: 환자 유래 줄기세포
@@ -209,7 +214,6 @@ ko:
       - 학회 참석
       - 연구실 구성원
       - 야외 행사
-      - BRØ1 연구실 구성원
 
   contact:
     sub: 연락처
@@ -252,6 +256,12 @@ en:
     address: 5F Meta Convergence Building (W13), KAIST, 291 Daehak-ro, Yuseong-gu, Daejeon 34141, Korea
     dept: KAIST Brain and Cognitive Sciences
     old_site: Previous website
+  member:
+    research: Research
+    projects: Current projects
+    publications: Publications
+    presentations: Presentations
+    education: Education
   doc:
     newsletter: Lab newsletter
     back_members: All members
@@ -272,7 +282,6 @@ en:
     prev_news: Previous news
     next_news: Next news
     slide_organoid: Brain organoids in culture
-    slide_team: Members of the BRØ1 lab
     research_lead: We differentiate patient-derived induced pluripotent stem cells (hiPSCs) into brain cells and brain organoids, profile the pathophysiology of each patient, and combine these data with AI to build a preclinical testbed that predicts personalised treatments.
     pipeline:
       - title: Patient-derived stem cells
@@ -438,7 +447,6 @@ en:
       - Attending a conference
       - Lab members
       - Outdoor event
-      - Members of the BRØ1 lab
 
   contact:
     sub:

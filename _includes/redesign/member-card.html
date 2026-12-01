@@ -5,7 +5,15 @@
 {%- include redesign/photo-lookup.html member=include.member -%}
 {%- unless mc_src -%}{%- if mc.image -%}{%- assign mc_src = "/" | append: mc.image -%}{%- else -%}{%- assign mc_src = "/images/fallback.svg" -%}{%- endif -%}{%- endunless -%}
 {%- assign mc_role = site.data.redesign_roles[mc.role] | default: site.data.types[mc.role].description | default: mc.role -%}
+{%- comment -%} Cards link to the member's own page once it has content from the member-page form. {%- endcomment -%}
+{%- if mc.research %}
+<a class="card" href="{{ mc.url | relative_url }}">
+  <img src="{{ mc_src | relative_url }}" alt="" loading="lazy">
+  <div class="name"><b>{{ mc.name }}</b><span>{{ mc_role }}</span></div>
+</a>
+{%- else %}
 <div class="card">
   <img src="{{ mc_src | relative_url }}" alt="{{ mc.name }}" loading="lazy">
   <div class="name"><b>{{ mc.name }}</b><span>{{ mc_role }}</span></div>
 </div>
+{%- endif %}

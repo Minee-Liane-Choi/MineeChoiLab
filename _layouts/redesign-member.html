@@ -17,8 +17,79 @@ layout: redesign
     <img src="{{ mc_src | relative_url }}" alt="{{ page.name }}">
     <div>
       <div class="doc">
-{{ content }}
+{{ content | remove: '<p><strong>Project:</strong> TBC <br /></p>' | remove: '<p><strong>Project:</strong> TBC <br></p>' }}
       </div>
+      {%- comment -%}
+        Sections filled from the member's own answers to the member-page form
+        (front matter: keywords, research, projects, papers, presentations, education, other_links).
+      {%- endcomment -%}
+      {%- assign tmb = t.member -%}
+      {%- if page.keywords or page.research %}
+      <section class="m-sec">
+        <h2>{{ tmb.research }}</h2>
+        {%- if page.keywords %}
+        <ul class="chips">{% for k in page.keywords %}<li>{{ k | escape }}</li>{% endfor %}</ul>
+        {%- endif %}
+        {%- for para in page.research %}
+        {{ para | markdownify }}
+        {%- endfor %}
+      </section>
+      {%- endif %}
+      {%- if page.projects %}
+      <section class="m-sec">
+        <h2>{{ tmb.projects }}</h2>
+        <ul class="m-list">
+          {%- for p in page.projects %}
+          <li>{{ p | escape }}</li>
+          {%- endfor %}
+        </ul>
+      </section>
+      {%- endif %}
+      {%- if page.papers %}
+      <section class="m-sec">
+        <h2>{{ tmb.publications }}</h2>
+        <ul class="m-list">
+          {%- for p in page.papers %}
+            {%- assign cite = site.data.citations | where: "id", p.id | first -%}
+            {%- assign pt = p.title | default: cite.title -%}
+            {%- assign pa = p.authors | default: cite.authors -%}
+            {%- assign pp = p.publisher | default: cite.publisher -%}
+            {%- assign pd = p.date | default: cite.date -%}
+            {%- assign doi = p.id | remove_first: "doi:" -%}
+            {%- assign doi_url = "https://doi.org/" | append: doi -%}
+            {%- assign pl = p.link | default: cite.link | default: doi_url %}
+          <li>
+            <a class="t" href="{{ pl }}">{{ pt | escape }}</a>
+            <span class="who">{% for a in pa %}{% if a == page.name %}<b>{{ a }}</b>{% else %}{{ a }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</span>
+            <span class="meta">{{ pp }} · {{ pd | date: "%Y" }}{% if p.position %} · {{ p.position }}{% endif %}</span>
+          </li>
+          {%- endfor %}
+        </ul>
+      </section>
+      {%- endif %}
+      {%- if page.presentations %}
+      <section class="m-sec">
+        <h2>{{ tmb.presentations }}</h2>
+        <ul class="m-list">
+          {%- for p in page.presentations %}
+          <li>
+            <span class="t">{{ p.title | escape }}</span>
+            <span class="meta"><span class="kind">{{ p.type }}</span>{{ p.event | escape }} · {{ p.place | escape }} · {{ p.date }}</span>
+          </li>
+          {%- endfor %}
+        </ul>
+      </section>
+      {%- endif %}
+      {%- if page.education %}
+      <section class="m-sec">
+        <h2>{{ tmb.education }}</h2>
+        <ul class="m-list">
+          {%- for e in page.education %}
+          <li><span class="t">{{ e.degree | escape }}, {{ e.field | escape }}</span><span class="meta">{{ e.school | escape }} · {{ e.years }}</span></li>
+          {%- endfor %}
+        </ul>
+      </section>
+      {%- endif %}
       {%- assign link_keys = "email,orcid,google-scholar,research-gate,github,twitter" | split: "," -%}
       {%- capture link_list -%}
         {%- for key in link_keys -%}
@@ -34,6 +105,9 @@ layout: redesign
             {%- endcase %}
         <a class="btn" href="{{ href }}">{{ site.data.types[key].text }}</a>
           {%- endif -%}
+        {%- endfor -%}
+        {%- for l in page.other_links %}
+        <a class="btn" href="{{ l.url }}">{{ l.name | escape }}</a>
         {%- endfor -%}
       {%- endcapture -%}
       {%- if link_list != "" %}

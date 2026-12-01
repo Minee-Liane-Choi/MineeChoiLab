@@ -2,6 +2,7 @@
 name: Wooyeop Choi
 image: images/team/brepair/wooyeop-choi.jpg
 role: ug
+joined: "2026"
 links:
   email:
   orcid:

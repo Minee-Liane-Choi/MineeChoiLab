@@ -2,6 +2,7 @@
 name: Yeeun Shin
 image: images/team/brepair/yeeun-shin.jpg
 role: mhd
+joined: "2026-09"
 links:
   email:
   orcid:

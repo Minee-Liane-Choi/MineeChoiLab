@@ -4,7 +4,6 @@
 {%- assign h = t.home -%}
 {%- assign ci = t.contact_info -%}
 {%- assign base = t.base -%}
-{%- assign current_roles = "pi,postdoc,chief,phd,mhd,ms,uhd,ug,intern,associate,admin" | split: "," -%}
 <nav class="dots" aria-label="{{ h.sections_label }}">
   <a href="#intro" class="on"><span>Home</span></a>
   <a href="#research"><span>Research</span></a>
@@ -39,9 +38,7 @@
   </div>
   <div class="right">
     <div class="slides">
-      <img class="on" src="{{ '/redesign/assets/photos/organoid-plate.jpg' | relative_url }}" alt="{{ h.slide_organoid }}" data-cap="{{ h.slide_organoid }}">
-      <img src="{{ '/redesign/assets/photos/lab-team-2025.jpg' | relative_url }}" alt="{{ h.slide_team }}" data-cap="{{ h.slide_team }}" style="object-position: 46% center" loading="lazy">
-    </div>
+      <img class="on" src="{{ '/redesign/assets/photos/organoid-plate.jpg' | relative_url }}" alt="{{ h.slide_organoid }}" data-cap="{{ h.slide_organoid }}">    </div>
     <span class="slide-cap" aria-hidden="true">{{ h.slide_organoid }}</span>
   </div>
 </section>
@@ -88,9 +85,12 @@
     </div>
   </div>
   <div class="cards">
-    {%- for r in current_roles -%}
-      {%- assign people = site.members | where: "role", r -%}
-      {%- for m in people %}
+    {%- comment -%} PI first, then the groups of the members page, each longest-serving first. {%- endcomment -%}
+    {%- assign home_groups = "pi" | split: "," -%}
+    {%- for g in t.members.groups -%}{%- assign home_groups = home_groups | push: g.roles -%}{%- endfor -%}
+    {%- for hg in home_groups -%}
+      {%- include redesign/members-sorted.html roles=hg -%}
+      {%- for m in ms_people %}
     {% include redesign/member-card.html member=m %}
       {%- endfor -%}
     {%- endfor %}

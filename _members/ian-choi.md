@@ -2,6 +2,7 @@
 name: Ian Choi
 image: images/team/brepair/ian-choi.jpg
 role: uhd
+joined: "2025-09"
 links:
   email:
   orcid:

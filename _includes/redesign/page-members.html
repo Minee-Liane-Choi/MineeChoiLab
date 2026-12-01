@@ -32,18 +32,13 @@
   <div class="wrap">
     <div class="sec-head"><div><h2>{{ tm.current_title }}</h2>{% if tm.current_sub %}<p class="ko">{{ tm.current_sub }}</p>{% endif %}</div></div>
     {%- for g in tm.groups -%}
-      {%- assign roles = g.roles | split: "|" -%}
-      {%- assign count = 0 -%}
-      {%- for r in roles -%}{%- assign found = site.members | where: "role", r -%}{%- assign count = count | plus: found.size -%}{%- endfor -%}
-      {%- if count > 0 %}
+      {%- include redesign/members-sorted.html roles=g.roles -%}
+      {%- if ms_people.size > 0 %}
     <div class="role-group">
       <h3>{{ g.title }}{% if g.sub %}<span>{{ g.sub }}</span>{% endif %}</h3>
       <div class="grid-cards">
-        {%- for r in roles -%}
-          {%- assign people = site.members | where: "role", r -%}
-          {%- for person in people %}
+        {%- for person in ms_people %}
         {% include redesign/member-card.html member=person %}
-          {%- endfor -%}
         {%- endfor %}
       </div>
     </div>

@@ -2,6 +2,7 @@
 name: Geonhee Go
 image: images/team/brepair/gunhee-go.jpg
 role: intern
+joined: "2026-06"
 links:
   email:
   orcid:
