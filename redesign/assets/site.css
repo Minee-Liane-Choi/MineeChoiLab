@@ -243,13 +243,24 @@ a.card:hover .name b, a.card:focus-visible .name b { text-decoration: underline;
 
 /* news */
 .press { list-style: none; margin: 0; padding: 0; border-top: 2px solid var(--title); }
-.press li a { display: grid; grid-template-columns: 120px minmax(0, 1fr) 160px; gap: 20px; padding: 20px 0; border-bottom: 1px solid var(--line); }
+.press li { border-bottom: 1px solid var(--line); }
+.press li > a { display: grid; grid-template-columns: 120px minmax(0, 1fr) 160px; gap: 20px; padding: 20px 0; }
 .press .d { font-variant-numeric: tabular-nums; color: #888; }
 .press .t { font-weight: 600; color: var(--title); display: block; }
 .press a:hover .t { color: var(--kaist); text-decoration: underline; text-underline-offset: 3px; }
 .press .s { font-size: 14px; display: block; margin-top: 2px; }
 .press .src { text-align: right; font-size: 14px; color: #888; }
 .press .src span { display: block; font-size: 12px; color: #aaa; }
+.press li[hidden], .press-more[hidden] { display: none; }
+.press-more { display: block; margin: 28px auto 0; padding: 12px 28px; border: 1px solid var(--line); background: #fff; color: var(--title); font: inherit; font-size: 15px; cursor: pointer; }
+.press-more:hover { border-color: var(--kaist); color: var(--kaist); }
+.press-more span { color: #888; }
+.press .also { margin: -8px 0 18px 140px; font-size: 14px; color: #888; }
+.press .also summary { width: fit-content; cursor: pointer; }
+.press .also summary:hover { color: var(--kaist); }
+.press .also p { margin: 8px 0 0; line-height: 1.9; }
+.press .also a { display: inline-block; margin-right: 14px; color: inherit; }
+.press .also a:hover { color: var(--kaist); text-decoration: underline; text-underline-offset: 3px; }
 .videos { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; }
 .videos a { display: block; }
 .videos .thumb { aspect-ratio: 16 / 9; background: #222; position: relative; overflow: hidden; display: grid; place-items: center; color: #fff; font-weight: 600; }
@@ -383,8 +394,9 @@ a.card:hover .name b, a.card:focus-visible .name b { text-decoration: underline;
   .grid-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
   .names { grid-template-columns: 1fr 1fr; }
   .alumni { grid-template-columns: 1fr 1fr; }
-  .press li a { grid-template-columns: 1fr; gap: 4px; }
+  .press li > a { grid-template-columns: 1fr; gap: 4px; }
   .press .src { text-align: left; }
+  .press .also { margin-left: 0; }
   .press .src span { display: inline; margin-left: 6px; }
   .posts { grid-template-columns: 1fr; }
   .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: 160px; }
