@@ -1,1 +1,1 @@
-Sitemap: /old/sitemap.xml
+Sitemap: https://mineechoilab.kaist.ac.kr/old/sitemap.xml
