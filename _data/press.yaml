@@ -2,9 +2,24 @@
 # Newest first. Add new items at the top of each list.
 # Use `display: "..."` instead of `date:` when an item has no exact date.
 # Video titles are short descriptions; `url` links to the original video.
+# `more:` lists other outlets that ran the same story; they show in a fold-out under the row.
 # `title_en`, `source_en`, `display_en` are shown on the English pages (/en/).
 
 articles:
+  - date: 2026-10-24
+    source: "헬스경향"
+    category: "인터뷰·강연"
+    title: "“파킨슨병 치료의 새로운 길 모색”…KMDS, 창립 20주년 추계학술대회 개최"
+    url: https://www.k-health.com/news/articleView.html?idxno=101849
+    title_en: "\"Seeking new paths in Parkinson's treatment\": Korean Movement Disorder Society marks 20 years with its autumn meeting"
+    source_en: "K-Health"
+  - date: 2026-09-04
+    source: "아시아경제"
+    category: "인터뷰·강연"
+    title: "[굿브레인 2026]\"GLP-1, 뇌질환 치료 블록버스터 가능\"…전문가들 한 목소리"
+    url: https://v.daum.net/v/20260904113239481
+    title_en: "[Good Brain 2026] \"GLP-1 could be a blockbuster for brain disease,\" experts agree"
+    source_en: "Asia Economy"
   - date: 2026-09-04
     source: "아시아경제"
     category: "인터뷰·강연"
@@ -12,6 +27,13 @@ articles:
     url: https://v.daum.net/v/4w3w6A8Bkd
     title_en: "[Good Brain 2026] KAIST Prof. Minee Choi: \"For GLP-1 drugs in brain disease, patient selection comes first\""
     source_en: "Asia Economy"
+  - date: 2026-02-21
+    source: "조선일보"
+    category: "연구실 소식"
+    title: "대만 포모사그룹 회장, KAIST 명예박사 됐다"
+    url: https://v.daum.net/v/20260221004149115
+    title_en: "Chair of Taiwan's Formosa Group receives honorary doctorate from KAIST"
+    source_en: "Chosun Ilbo"
   - date: 2025-11-10
     source: "KAIST 뇌인지과학과"
     category: "연구실 소식"
@@ -19,6 +41,79 @@ articles:
     url: https://bcs.kaist.ac.kr/korean/sub0801/view/page/2/id/416
     title_en: "OPEN KAIST 2025: Make your own mini-brain (brain organoid)"
     source_en: "KAIST Brain and Cognitive Sciences"
+  - date: 2025-11-09
+    source: "고대신문"
+    category: "인터뷰·강연"
+    title: "실험실에서 키우는 장기, 오가노이드 시대 다가온다"
+    url: https://www.kunews.ac.kr/news/articleView.html?idxno=44707
+    title_en: "Organs grown in the lab: the age of organoids is coming"
+    source_en: "Korea University Newspaper"
+  - date: 2025-11-05
+    source: "바이오타임즈"
+    category: "인터뷰·강연"
+    title: "KAIST-오가노이드사이언스, 2025 ODC Community in KAIST’ 성료"
+    url: https://www.biotimes.co.kr/news/articleView.html?idxno=25118
+    title_en: "KAIST and Organoidsciences host the 2025 ODC Community in KAIST"
+    source_en: "Bio Times"
+    more:
+      - {source: "프라임경제", source_en: "Newsprime", url: "https://www.newsprime.co.kr/news/article/?no=710438"}
+      - {source: "나이스경제", source_en: "Nice Economy", url: "https://www.niceeconomy.co.kr/news/articleView.html?idxno=88067"}
+  - date: 2025-10-26
+    source: "국제뉴스"
+    category: "인터뷰·강연"
+    title: "'오송 바이오 2025' 한·미·일 바이오 협력강화 계기 마련"
+    url: https://www.gukjenews.com/news/articleView.html?idxno=3410408
+    title_en: "Osong Bio 2025 strengthens bio cooperation between Korea, the US and Japan"
+    source_en: "Gukje News"
+    more:
+      - {source: "한국NGO신문", source_en: "Korea NGO News", url: "https://www.ngonews.kr/news/articleView.html?idxno=216894"}
+      - {source: "아시아투데이", source_en: "Asia Today", url: "https://www.asiatoday.co.kr/kn/view.php?key=20251026010010013"}
+  - date: 2025-10-23
+    source: "동아사이언스"
+    category: "연구실 소식"
+    title: "KAIST 연구실 문 연다…30일 최첨단 과학 체험 'OPEN KAIST 2025'"
+    url: https://www.dongascience.com/ko/news/74687
+    title_en: "KAIST opens its labs to the public: OPEN KAIST 2025"
+    source_en: "DongA Science"
+    more:
+      - {source: "뉴스1", source_en: "News1", url: "https://v.daum.net/v/20251023081517713"}
+      - {source: "전자신문", source_en: "ETNews", url: "https://v.daum.net/v/20251023120138970"}
+      - {source: "헤럴드경제", source_en: "Herald Business", url: "https://v.daum.net/v/20251023114047172"}
+      - {source: "아시아경제", source_en: "Asia Economy", url: "https://v.daum.net/v/20251023080311492"}
+      - {source: "뉴스밴드", source_en: "Newsband", url: "http://www.newsband.kr/news/articleView.html?idxno=531158"}
+      - {source: "내외일보", source_en: "Naewoe Ilbo", url: "https://www.naewoeilbo.com/news/articleView.html?idxno=2216947"}
+      - {source: "충청일보", source_en: "Chungcheong Ilbo", url: "https://www.ccdailynews.com/news/articleView.html?idxno=2374471"}
+      - {source: "한국강사신문", source_en: "Lecturer News", url: "https://www.lecturernews.com/news/articleView.html?idxno=189324"}
+      - {source: "서울파이낸스", source_en: "Seoul Finance", url: "https://www.seoulfn.com/news/articleView.html?idxno=610224"}
+  - date: 2025-10-04
+    source: "뉴시스"
+    category: "인터뷰·강연"
+    title: "'오가노이드' 석학들 원광대 집결…바이오심포지엄 성료"
+    url: https://www.newsis.com/view/NISX20250930_0003349293
+    title_en: "Organoid experts gather at Wonkwang University for a bio symposium"
+    source_en: "Newsis"
+    more:
+      - {source: "비욘드포스트", source_en: "Beyond Post", url: "https://www.beyondpost.co.kr/view.php?ud=20250901103108181746a9e4dd7f_30"}
+      - {source: "프라임경제", source_en: "Newsprime", url: "https://www.newsprime.co.kr/news/article/?no=706201"}
+  - date: 2025-09-15
+    source: "중부일보"
+    category: "인터뷰·강연"
+    title: "김준혁 의원 “AI는 새 교육 전환점”… ‘AI시대 교육의 미래’ 포럼 개최"
+    url: https://v.daum.net/v/20250915171311845
+    title_en: "National Assembly forum on the future of education in the age of AI"
+    source_en: "Joongbu Ilbo"
+    more:
+      - {source: "서울경제", source_en: "Seoul Economic Daily", url: "https://v.daum.net/v/20250829090859968"}
+  - date: 2025-06-21
+    source: "엔디엔뉴스"
+    category: "인터뷰·강연"
+    title: "화성시연구원, '화성특례시 AI 포럼' 성료"
+    url: https://www.ndnnews.co.kr/news/articleView.html?idxno=842397
+    title_en: "Hwaseong Research Institute holds its AI forum"
+    source_en: "NDN News"
+    more:
+      - {source: "공공뉴스", source_en: "Public News", url: "http://www.00news.co.kr/news/articleView.html?idxno=95016"}
+      - {source: "일간투데이", source_en: "Daily Today", url: "https://www.dtoday.co.kr/news/articleView.html?idxno=714884"}
   - date: 2025-04-27
     source: "연합뉴스"
     category: "연구 보도"
@@ -26,6 +121,35 @@ articles:
     url: https://www.yna.co.kr/view/AKR20250425147900063
     title_en: "RNA-editing enzyme involved in the onset of Parkinson's disease identified"
     source_en: "Yonhap News"
+    more:
+      - {source: "뉴스1", source_en: "News1", url: "https://v.daum.net/v/20250427153334823"}
+      - {source: "뉴시스", source_en: "Newsis", url: "https://v.daum.net/v/20250427120106690"}
+      - {source: "동아사이언스", source_en: "DongA Science", url: "https://www.dongascience.com/ko/news/71371"}
+      - {source: "전자신문", source_en: "ETNews", url: "https://v.daum.net/v/20250427210304869"}
+      - {source: "조선비즈", source_en: "Chosun Biz", url: "https://v.daum.net/v/20250427125342494"}
+      - {source: "한국경제", source_en: "Korea Economic Daily", url: "https://v.daum.net/v/20250427173804955"}
+      - {source: "헤럴드경제", source_en: "Herald Business", url: "https://v.daum.net/v/20250427124011255"}
+      - {source: "아시아경제", source_en: "Asia Economy", url: "https://v.daum.net/v/20250429144038449"}
+      - {source: "이데일리", source_en: "Edaily", url: "https://v.daum.net/v/20250427120020573"}
+      - {source: "디지털타임스", source_en: "Digital Times", url: "https://v.daum.net/v/20250427130314648"}
+      - {source: "MBN", source_en: "MBN", url: "https://v.daum.net/v/20250427163630476"}
+      - {source: "아이뉴스24", source_en: "iNews24", url: "https://v.daum.net/v/20250427120035624"}
+      - {source: "청년일보", source_en: "Youth Daily", url: "https://www.youthdaily.co.kr/news/article.html?no=183816"}
+      - {source: "뉴스웍스", source_en: "NewsWorks", url: "https://www.newsworks.co.kr/news/articleView.html?idxno=793589"}
+      - {source: "한국강사신문", source_en: "Lecturer News", url: "https://www.lecturernews.com/news/articleView.html?idxno=176867"}
+      - {source: "충청일보", source_en: "Chungcheong Ilbo", url: "https://www.ccdailynews.com/news/articleView.html?idxno=2339397"}
+      - {source: "세이프타임즈", source_en: "Safe Times", url: "https://www.safetimes.co.kr/news/articleView.html?idxno=229060"}
+      - {source: "조세일보", source_en: "Jose Ilbo", url: "http://www.joseilbo.com/news/htmls/2025/04/20250427542029.html"}
+      - {source: "서울파이낸스", source_en: "Seoul Finance", url: "http://www.seoulfn.com/news/articleView.html?idxno=555676"}
+      - {source: "굿모닝충청", source_en: "Good Morning Chungcheong", url: "https://www.goodmorningcc.com/news/articleView.html?idxno=420217"}
+      - {source: "글로벌이코노믹", source_en: "Global Economic", url: "http://www.g-enews.com/view.php?ud=202504251440563613b60030fa2_1"}
+      - {source: "파퓰러사이언스", source_en: "Popular Science Korea", url: "https://www.popsci.co.kr/news/articleView.html?idxno=22930"}
+      - {source: "강원도민일보", source_en: "Kangwon Domin Ilbo", url: "https://v.daum.net/v/20250428074459275"}
+      - {source: "EurekAlert!", source_en: "EurekAlert!", url: "https://www.eurekalert.org/news-releases/1082564"}
+      - {source: "Parkinson's News Today", source_en: "Parkinson's News Today", url: "https://parkinsonsnewstoday.com/news/rna-editing-enzyme-adar1-new-parkinsons-target/"}
+      - {source: "News-Medical", source_en: "News-Medical", url: "https://www.news-medical.net/news/20250503/RNA-editing-enzyme-found-to-trigger-neuroinflammation-in-Parkinsons.aspx"}
+      - {source: "NR Times", source_en: "NR Times", url: "https://nrtimes.co.uk/?p=38761"}
+      - {source: "Asia Economy (English)", source_en: "Asia Economy (English)", url: "https://cm.asiae.co.kr/en/article/2025042708424577859"}
   - date: 2025-04-15
     source: "연합뉴스"
     category: "연구실 소식"
@@ -33,6 +157,20 @@ articles:
     url: https://www.yna.co.kr/view/AKR20250415037900063
     title_en: "Dancing robots and artificial brains: KAIST technologies at a science festival"
     source_en: "Yonhap News"
+    more:
+      - {source: "전자신문", source_en: "ETNews", url: "https://v.daum.net/v/20250415102503874"}
+      - {source: "헤럴드경제", source_en: "Herald Business", url: "https://v.daum.net/v/20250415082252511"}
+      - {source: "헬로디디", source_en: "HelloDD", url: "https://www.hellodd.com/news/articleView.html?idxno=107594"}
+      - {source: "쿠키뉴스", source_en: "Kuki News", url: "https://v.daum.net/v/20250415085804646"}
+      - {source: "노컷뉴스", source_en: "Nocut News", url: "https://v.daum.net/v/20250415112114036"}
+      - {source: "충청뉴스", source_en: "Chungcheong News", url: "http://www.ccnnews.co.kr/news/articleView.html?idxno=368636"}
+      - {source: "뉴스밴드", source_en: "Newsband", url: "http://www.newsband.kr/news/articleView.html?idxno=510142"}
+      - {source: "E동아", source_en: "E-Donga", url: "https://edu.donga.com/news/articleView.html?idxno=85411"}
+      - {source: "한국강사신문", source_en: "Lecturer News", url: "https://www.lecturernews.com/news/articleView.html?idxno=176243"}
+      - {source: "파퓰러사이언스", source_en: "Popular Science Korea", url: "https://www.popsci.co.kr/news/articleView.html?idxno=22819"}
+      - {source: "충청일보", source_en: "Chungcheong Ilbo", url: "https://www.ccdailynews.com/news/articleView.html?idxno=2336973"}
+      - {source: "베리타스알파", source_en: "Veritas Alpha", url: "https://www.veritas-a.com/news/articleView.html?idxno=549799"}
+      - {source: "대전시티저널", source_en: "Daejeon City Journal", url: "http://www.gocj.net/news/articleView.html?idxno=139665"}
   - date: 2025-02-28
     source: "KAIST 뇌인지과학과"
     category: "인터뷰·강연"
@@ -40,6 +178,13 @@ articles:
     url: https://bcs.kaist.ac.kr/sub0706/view/id/326
     title_en: "Faculty interview: Prof. Minee Choi"
     source_en: "KAIST Brain and Cognitive Sciences"
+  - date: 2025-02-17
+    source: "헤럴드경제"
+    category: "연구실 소식"
+    title: "KAIST, 대만 포모사 180억 투자유치…난치성질환 ‘R&D센터’ 만든다"
+    url: https://v.daum.net/v/20250217083325224
+    title_en: "KAIST secures KRW 18 billion from Taiwan's Formosa Group for an R&D centre on intractable diseases"
+    source_en: "Herald Business"
   - date: 2025-02-03
     source: "동아일보"
     category: "인터뷰·강연"
@@ -47,6 +192,24 @@ articles:
     url: https://www.donga.com/news/Economy/article/all/20250203/130953868/1
     title_en: "A society hooked on short-form video: tolerant brains and weakened impulse control"
     source_en: "Dong-A Ilbo"
+  - date: 2025-02-03
+    source: "동아일보"
+    category: "인터뷰·강연"
+    title: "“청소년 뇌, 찰흙처럼 말랑한 상태… 숏폼 중독 더 치명적”"
+    url: https://www.donga.com/news/Economy/article/all/20250203/130953854/1
+    title_en: "\"Teenage brains are as soft as clay\": why short-form addiction hits them harder"
+    source_en: "Dong-A Ilbo"
+  - date: 2025-01-09
+    source: "헬스경향"
+    category: "연구실 소식"
+    title: "KAIST-에이티앤씨, 혁신적인 뇌질환 디지털 치료 장비 개발 위한 MOU 체결"
+    url: https://www.k-health.com/news/articleView.html?idxno=77549
+    title_en: "KAIST and AT&C sign an MOU on digital treatment devices for brain disease"
+    source_en: "K-Health"
+    more:
+      - {source: "헤럴드경제", source_en: "Herald Business", url: "https://v.daum.net/v/20250110112551584"}
+      - {source: "디멘시아뉴스", source_en: "Dementia News", url: "https://www.dementianews.co.kr/news/articleView.html?idxno=10039"}
+      - {source: "테크월드", source_en: "TechWorld", url: "https://www.epnc.co.kr/news/articleView.html?idxno=311129"}
   - date: 2024-12-03
     source: "연합뉴스"
     category: "연구실 소식"
@@ -54,6 +217,18 @@ articles:
     url: https://www.yna.co.kr/view/AKR20241203030500063
     title_en: "\"Let's build a campus culture of asking questions\": KAIST Q-Day"
     source_en: "Yonhap News"
+    more:
+      - {source: "뉴스1", source_en: "News1", url: "https://v.daum.net/v/20241203083126674"}
+      - {source: "헤럴드경제", source_en: "Herald Business", url: "https://v.daum.net/v/20241203113714094"}
+      - {source: "한국강사신문", source_en: "Lecturer News", url: "https://www.lecturernews.com/news/articleView.html?idxno=167443"}
+      - {source: "워크투데이", source_en: "Work Today", url: "http://www.worktoday.co.kr/news/articleView.html?idxno=61275"}
+  - date: 2024-11-19
+    source: "카이스트신문"
+    category: "인터뷰·강연"
+    title: "Hello! KAIST 개최, Early Admission 전형 합격생의 심리적 거리감을 줄이다"
+    url: https://times.kaist.ac.kr/news/articleView.html?idxno=22005
+    title_en: "Hello! KAIST welcomes early-admission students"
+    source_en: "The KAIST Times"
   - display: "2024 하반기호"
     source: "KAIST Vision"
     category: "인터뷰·강연"
@@ -62,6 +237,73 @@ articles:
     title_en: "Meeting neuroscience through interdisciplinary science classes"
     source_en: "KAIST Vision"
     display_en: "Late 2024 issue"
+  - date: 2024-09-22
+    source: "일요신문"
+    category: "인터뷰·강연"
+    title: "‘챗GPT 활용 영어교육 가능성과 미래’ AI교육포럼, 국회에서 성황리 개최"
+    url: https://www.ilyo.co.kr/?ac=article_view&entry_id=479272
+    title_en: "AI education forum at the National Assembly: ChatGPT in English education"
+    source_en: "Ilyo Shinmun"
+    more:
+      - {source: "서울경제", source_en: "Seoul Economic Daily", url: "https://v.daum.net/v/20240924092802911"}
+  - date: 2024-07-07
+    source: "매일경제"
+    category: "인터뷰·강연"
+    title: "인공지능 활용 ‘브레인링크 X랩 토크 콘서트’...9일부터 12일까지"
+    url: https://v.daum.net/v/20240707105700549
+    title_en: "BrainLink X-Lab talk concert on using AI, 9–12 July"
+    source_en: "Maeil Business Newspaper"
+  - date: 2024-05-09
+    source: "지디넷코리아"
+    category: "연구실 소식"
+    title: "대만 포모사 샌디왕 회장, KAIST에 '규모의 투자'"
+    url: https://v.daum.net/v/20240509123125540
+    title_en: "Formosa Group chair Sandy Wang to invest in KAIST"
+    source_en: "ZDNet Korea"
+    more:
+      - {source: "동아사이언스", source_en: "DongA Science", url: "https://www.dongascience.com/ko/news/65344"}
+      - {source: "헤럴드경제", source_en: "Herald Business", url: "https://v.daum.net/v/20240509085945101"}
+      - {source: "아시아경제", source_en: "Asia Economy", url: "https://v.daum.net/v/20240509084556710"}
+      - {source: "아이뉴스24", source_en: "iNews24", url: "https://v.daum.net/v/20240509141728853"}
+      - {source: "머니투데이", source_en: "Money Today", url: "https://v.daum.net/v/20240509100001541"}
+      - {source: "쿠키뉴스", source_en: "Kuki News", url: "https://v.daum.net/v/20240509175606116"}
+  - date: 2024-04-25
+    source: "아시아경제"
+    category: "연구실 소식"
+    title: "보행 로봇 ‘하운드’ 등 KAIST 연구 성과, 대전서 체험·전시"
+    url: https://v.daum.net/v/20240425083929624
+    title_en: "KAIST research on show at the 2024 Korea Science Festival in Daejeon"
+    source_en: "Asia Economy"
+    more:
+      - {source: "뉴스1", source_en: "News1", url: "https://v.daum.net/v/20240425135904861"}
+      - {source: "대학저널", source_en: "University Journal", url: "https://dhnews.co.kr/news/view/1065587021825060"}
+      - {source: "충청뉴스", source_en: "Chungcheong News", url: "http://www.ccnnews.co.kr/news/articleView.html?idxno=332848"}
+      - {source: "대전시티저널", source_en: "Daejeon City Journal", url: "http://www.gocj.net/news/articleView.html?idxno=133787"}
+      - {source: "뉴스밴드", source_en: "Newsband", url: "http://www.newsband.kr/news/articleView.html?idxno=470389"}
+      - {source: "한국강사신문", source_en: "Lecturer News", url: "https://www.lecturernews.com/news/articleView.html?idxno=151221"}
+      - {source: "뉴스충청인", source_en: "News Chungcheongin", url: "http://www.cndnews.co.kr/402185"}
+      - {source: "이코노미사이언스", source_en: "Economy Science", url: "http://www.e-science.co.kr/news/articleView.html?idxno=90874"}
+  - date: 2023-09-19
+    source: "카이스트신문"
+    category: "연구 보도"
+    title: "파킨슨병 환자의 개인별 치료를 가능하게 하는 플랫폼"
+    url: https://times.kaist.ac.kr/news/articleView.html?idxno=21420
+    title_en: "A platform for personalised treatment of Parkinson's disease"
+    source_en: "The KAIST Times"
+  - date: 2023-08-24
+    source: "동양일보"
+    category: "인터뷰·강연"
+    title: "클릭이사람/ 최민이 KAIST 뇌인지과학과 교수 연구팀"
+    url: https://www.dynews.co.kr/news/articleView.html?idxno=718241
+    title_en: "People in focus: Prof. Minee Choi's research team at KAIST"
+    source_en: "Dongyang Ilbo"
+  - date: 2023-08-21
+    source: "KISTI의 과학향기"
+    category: "연구 보도"
+    title: "'환자 맞춤형'으로 파킨슨병 정확히 예측하는 플랫폼 개발"
+    url: https://scent.kisti.re.kr/site/main/archive/6772
+    title_en: "A patient-specific platform that accurately predicts Parkinson's disease"
+    source_en: "KISTI Science Scent"
   - date: 2023-08-16
     source: "KAIST 홍보실"
     category: "연구 보도"
@@ -69,11 +311,48 @@ articles:
     url: https://www.kaist.ac.kr/news/html/news/?mng_no=30890&mode=V
     title_en: "AI opens the way to personalised treatment for Parkinson's disease"
     source_en: "KAIST News"
+    more:
+      - {source: "뉴스1", source_en: "News1", url: "https://v.daum.net/v/20230815084745018"}
+      - {source: "동아사이언스", source_en: "DongA Science", url: "https://www.dongascience.com/ko/news/61194"}
+      - {source: "전자신문", source_en: "ETNews", url: "https://v.daum.net/v/20230815120114058"}
+      - {source: "조선비즈", source_en: "Chosun Biz", url: "https://v.daum.net/v/20230815101904271"}
+      - {source: "헤럴드경제", source_en: "Herald Business", url: "https://biz.heraldcorp.com/article/3191805"}
+      - {source: "아시아경제", source_en: "Asia Economy", url: "https://v.daum.net/v/20230815141153975"}
+      - {source: "파이낸셜뉴스", source_en: "Financial News", url: "https://www.fnnews.com/news/202308151150223273"}
+      - {source: "디지털타임스", source_en: "Digital Times", url: "https://www.dt.co.kr/article/11530106"}
+      - {source: "국제신문", source_en: "Kookje Shinmun", url: "https://v.daum.net/v/20230815163212262"}
+      - {source: "인공지능신문", source_en: "AI Times Korea", url: "https://www.aitimes.kr/news/articleView.html?idxno=28727"}
+      - {source: "이뉴스투데이", source_en: "eNewsToday", url: "http://www.enewstoday.co.kr/news/articleView.html?idxno=2028615"}
+      - {source: "더팩트", source_en: "The Fact", url: "https://v.daum.net/v/20230815081512664"}
+      - {source: "베리타스알파", source_en: "Veritas Alpha", url: "https://www.veritas-a.com/news/articleView.html?idxno=468644"}
+      - {source: "데일리포스트", source_en: "Daily Post", url: "https://www.thedailypost.kr/news/articleView.html?idxno=100979"}
+      - {source: "뉴스프리존", source_en: "News Freezone", url: "https://www.newsfreezone.co.kr/news/articleView.html?idxno=505720"}
+      - {source: "보건의료연합신문", source_en: "Health & Medical News", url: "http://www.hmnews.co.kr/12167"}
+      - {source: "웹이코노미", source_en: "Web Economy", url: "http://www.webeconomy.co.kr/news/articleView.html?idxno=735996"}
+      - {source: "대학저널", source_en: "University Journal", url: "https://dhnews.co.kr/news/view/1065571563907021"}
+      - {source: "코리아플러스", source_en: "Korea Plus", url: "http://www.kplus.kr/news/articleView.html?idxno=457197"}
+      - {source: "메디컬투데이", source_en: "Medical Today", url: "http://www.mdtoday.co.kr/news/articleView.html?idxno=463940"}
+      - {source: "코리아헬스로그", source_en: "Korea Healthlog", url: "https://www.koreahealthlog.com/news/articleView.html?idxno=42596"}
+      - {source: "불교방송", source_en: "BBS News", url: "https://news.bbsi.co.kr/news/articleView.html?idxno=3121405"}
+      - {source: "정보통신신문", source_en: "Korea Information & Communication News", url: "https://www.koit.co.kr/news/articleView.html?idxno=115792"}
+      - {source: "아주경제", source_en: "Aju Business Daily", url: "https://www.ajunews.com/view/20230815150932641"}
+      - {source: "뉴데일리", source_en: "New Daily", url: "https://cc.newdaily.co.kr/site/data/html/2023/08/15/2023081500037.html"}
+      - {source: "에이티엔뉴스", source_en: "ATN News", url: "https://www.atnnews.co.kr/news/articleView.html?idxno=78328"}
+      - {source: "SciTechDaily", source_en: "SciTechDaily", url: "https://scitechdaily.com/ai-illuminates-pathways-of-parkinsons-subtypes-for-targeted-treatment/"}
   - date: 2022-08-30
     source: "UCL"
     category: "연구 보도"
     title: "Researchers uncover where and why proteins malfunction in Parkinson’s disease"
     url: https://www.ucl.ac.uk/brain-sciences/news/2022/aug/researchers-uncover-where-and-why-proteins-malfunction-parkinsons-disease
+    more:
+      - {source: "Medical Xpress", source_en: "Medical Xpress", url: "https://medicalxpress.com/news/2022-08-uncover-proteins-malfunction-parkinson-disease.html"}
+  - date: 2020-11-20
+    source: "BRIC 한빛사"
+    category: "인터뷰·강연"
+    title: "[한빛사 인터뷰] 최민이 (UCL Queen Square Institute of Neurology, The Francis Crick Institute)"
+    url: https://www.ibric.org/bric/hanbitsa/han-interview.do?mode=view&id=66109&authorId=29649
+    title_en: "Interview: Minee L. Choi (UCL Queen Square Institute of Neurology, The Francis Crick Institute)"
+    source_en: "BRIC"
 
 videos:
   - date: 2025-06-14

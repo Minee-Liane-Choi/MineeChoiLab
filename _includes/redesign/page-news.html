@@ -29,9 +29,18 @@
           <span><span class="t">{{ at }}</span></span>
           <span class="src">{{ as }}<span>{{ tn.categories[a.category] | default: a.category }}</span></span>
         </a>
+        {%- if a.more %}
+        <details class="also">
+          <summary>{{ tn.more_outlets }} {{ a.more | size }}</summary>
+          <p>
+            {%- for m in a.more %}<a href="{{ m.url }}">{% if lang == "en" %}{{ m.source_en | default: m.source }}{% else %}{{ m.source }}{% endif %}</a>{% endfor -%}
+          </p>
+        </details>
+        {%- endif %}
       </li>
       {%- endfor %}
     </ul>
+    <button type="button" class="press-more" hidden>{{ tn.show_more }} <span></span></button>
   </div>
 </section>
 

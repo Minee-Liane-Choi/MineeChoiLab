@@ -192,6 +192,8 @@ ko:
     press_sub: Press & Talks
     filter_label: 분류
     all: 전체
+    more_outlets: 다른 매체
+    show_more: 더 보기
     categories:
       연구 보도: 연구 보도
       인터뷰·강연: 인터뷰·강연
@@ -425,6 +427,8 @@ en:
     press_sub:
     filter_label: Category
     all: All
+    more_outlets: Other outlets
+    show_more: Show more
     categories:
       연구 보도: Research coverage
       인터뷰·강연: Interviews & talks

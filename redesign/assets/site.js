@@ -88,15 +88,37 @@
     });
   }
 
-  // news: filter press by category
+  // news: filter press by category; show the first 10 rows until "show more" is pressed
   var filters = document.querySelectorAll('[data-filter]');
   if (filters.length) {
     var rows = document.querySelectorAll('.press li');
+    var more = document.querySelector('.press-more');
+    var cat = 'all';
+    var expanded = false;
+    var showRows = function () {
+      var n = 0;
+      rows.forEach(function (li) {
+        var match = cat === 'all' || li.dataset.cat === cat;
+        if (match) n += 1;
+        li.hidden = !match || (!expanded && n > 10);
+      });
+      more.hidden = expanded || n <= 10;
+      more.querySelector('span').textContent = n - 10;
+    };
     filters.forEach(function (b) {
       b.addEventListener('click', function () {
         filters.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
-        rows.forEach(function (li) { li.hidden = b.dataset.filter !== 'all' && li.dataset.cat !== b.dataset.filter; });
+        cat = b.dataset.filter;
+        showRows();
       });
     });
+    more.addEventListener('click', function () {
+      var next = Array.prototype.filter.call(rows, function (li) { return !li.hidden; }).length;
+      expanded = true;
+      showRows();
+      var shown = Array.prototype.filter.call(rows, function (li) { return !li.hidden; });
+      if (shown[next]) shown[next].querySelector('a').focus({ preventScroll: true });
+    });
+    showRows();
   }
 })();

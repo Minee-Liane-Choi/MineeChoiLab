@@ -12,7 +12,7 @@
 | --- | --- |
 | 구성원 (사진, 이름, 역할) | `_members/*.md` (`role` 값으로 현재 구성원·졸업생·협력 연구자를 나눔. 졸업하면 `ug` → `undergrax`처럼 바꿈) |
 | 논문 | `_data/sources.yaml` → CI가 `_data/citations.yaml`을 자동 생성 |
-| 보도 · 강연 · 영상 | `_data/press.yaml` (새 항목은 목록 맨 위에) |
+| 보도 · 강연 · 영상 | `_data/press.yaml` (새 항목은 목록 맨 위에, 같은 소식의 다른 매체는 `more:`에) |
 | 연구실 뉴스레터 | `_posts/` |
 | 모집 공고 | `_includes/vacancy-body.md` (이전 홈페이지의 `/old/vacancy/`와 공용) |
 | 영어 모집 공고 | `_includes/vacancy-body-en.md` (한국어 공고가 바뀌면 함께 고침) |
