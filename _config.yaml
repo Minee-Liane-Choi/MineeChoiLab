@@ -2,6 +2,8 @@ title: <strong><pink>BR</pink><pinkinvt><em>A</em>I</pinkinvt><pink>N</pink>  <b
 subtitle: by Minee Choi
 team: <strong><pink>B</pink><blue><em>R</em></blue><orange>Ø</orange><green>1</green></strong>
 description: KAIST BRAIN RePAIR & ORGANOID INTELLIGENCE
+# full address of the site, needed by sitemap.xml, robots.txt and link previews
+url: https://mineechoilab.kaist.ac.kr
 logo-text: true
 header: images/background.jpg
 footer: images/footer.jpg
@@ -66,6 +68,8 @@ exclude:
   - collage
   - contact
   - vacancy
+  # the newsletters' imaginary author, shown on the previous website only
+  - _members/soren-lorenson.md
 # the previous website's folder, written by _plugins/old_site.rb after the main build
 keep_files:
   - .git
