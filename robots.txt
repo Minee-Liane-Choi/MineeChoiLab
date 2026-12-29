@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /preview/
+
+Sitemap: https://mineechoilab.kaist.ac.kr/sitemap.xml

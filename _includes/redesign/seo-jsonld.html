@@ -1,0 +1,53 @@
+{%- comment -%}
+  Structured data for search engines (schema.org): the site's name, the lab and the PI.
+  Home page only.
+{%- endcomment -%}
+{%- assign root = "/" | absolute_url -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "{{ root }}#website",
+      "url": "{{ root }}",
+      "name": "KAIST BRØ1",
+      "alternateName": ["BRØ1 Lab", "BRO1 Lab", "최민이 교수 연구실", "Minee Choi Lab"],
+      "inLanguage": ["ko", "en"],
+      "publisher": { "@id": "{{ root }}#lab" }
+    },
+    {
+      "@type": "ResearchOrganization",
+      "@id": "{{ root }}#lab",
+      "name": "KAIST BRØ1",
+      "alternateName": ["카이스트 뇌 치료 및 오가노이드 지능 연구실", "Brain RePAIR & Organoid Intelligence Lab"],
+      "url": "{{ root }}",
+      "logo": "{{ '/redesign/assets/icon-192.png' | absolute_url }}",
+      "description": {{ t.description | jsonify }},
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "291 Daehak-ro, KAIST W13",
+        "addressLocality": "Yuseong-gu, Daejeon",
+        "postalCode": "34141",
+        "addressCountry": "KR"
+      },
+      "parentOrganization": { "@type": "CollegeOrUniversity", "name": "KAIST", "url": "https://www.kaist.ac.kr" },
+      "employee": { "@id": "{{ root }}#pi" },
+      "sameAs": ["https://www.youtube.com/@KAISTBrainRepairOrganoidIntell"]
+    },
+    {
+      "@type": "Person",
+      "@id": "{{ root }}#pi",
+      "name": "최민이",
+      "alternateName": "Minee Choi",
+      "jobTitle": "Principal Investigator",
+      "url": "{{ '/members/minee-choi.html' | absolute_url }}",
+      "worksFor": { "@id": "{{ root }}#lab" },
+      "sameAs": [
+        "https://orcid.org/{{ site.links.orcid }}",
+        "https://scholar.google.com/citations?user={{ site.links.google-scholar }}"
+      ]
+    }
+  ]
+}
+</script>

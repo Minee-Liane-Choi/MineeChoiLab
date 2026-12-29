@@ -52,3 +52,10 @@
 ## 아직 하지 않은 것
 
 - 연구 주제 개별 페이지(`_programmes/`)는 새 디자인에 따로 없고 `/research/`의 목록으로만 보입니다 (이전 홈페이지의 `/old/programmes/`에는 있음)
+
+## 검색 노출
+
+- 검색 결과에 나오는 제목과 설명: `_data/redesign_text.yaml`의 `seo`와 각 페이지의 `description`. 구성원·뉴스레터 설명은 `_includes/redesign/seo-text.html`이 자동으로 만듦
+- 사이트 이름과 연구실 정보(구조화 데이터): `_includes/redesign/seo-jsonld.html`, 홈에만 들어감
+- `robots.txt`(모든 검색 로봇 허용), `sitemap.xml`(자동 생성)
+- 구글 소유 확인 파일 `google506b869d86e43b0f.html`은 지우지 말 것

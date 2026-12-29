@@ -11,6 +11,24 @@ ko:
   menu_label: 주 메뉴
   menu_open: 메뉴 열기
   description: KAIST 뇌인지과학과 최민이 교수 연구실. 환자 유래 줄기세포와 뇌 오가노이드, 인공지능으로 뇌질환을 연구합니다.
+  # browser tab titles and the text shown in search results
+  seo:
+    site: KAIST 최민이 교수 연구실 BRØ1
+    home: KAIST 최민이 교수 연구실 BRØ1 · Brain RePAIR & Organoid Intelligence
+    lab: KAIST 뇌인지과학과 최민이 교수 연구실(BRØ1)
+    pages:
+      research: 연구 분야
+      members: 구성원
+      publications: 논문
+      news: 소식
+      contact: 연락처 · 연구원 모집
+    pi_name: 최민이 교수 (Minee Choi)
+    pi_description: 최민이 교수(Minee Choi, Ph.D.) · KAIST 뇌인지과학과 조교수. 환자 유래 줄기세포와 뇌 오가노이드, 인공지능으로 알츠하이머병과 파킨슨병을 연구합니다.
+    member: 구성원
+    alumni: 이전 구성원
+    collaborator: 공동연구자
+    newsletter: 뉴스레터
+    alumni_roles: [postdox, phx, mhx, mx, associatx, undergrax, interx, mdintx]
   footer:
     lab: 뇌인지과학과 최민이 교수 연구실
     address: 34141 대전광역시 유성구 대학로 291 KAIST W13 (Meta Convergence Building) 5층
@@ -253,6 +271,15 @@ en:
   menu_label: Main menu
   menu_open: Open menu
   description: Minee Choi lab, Department of Brain and Cognitive Sciences, KAIST. We study brain disease with patient-derived stem cells, brain organoids and AI.
+  seo:
+    site: Minee Choi Lab, KAIST BRØ1
+    home: Minee Choi Lab, KAIST BRØ1 · Brain RePAIR & Organoid Intelligence
+    pages:
+      research: Research
+      members: Members
+      publications: Publications
+      news: News
+      contact: Contact and open positions
   footer:
     lab: Minee Choi Lab, Department of Brain and Cognitive Sciences
     address: 5F Meta Convergence Building (W13), KAIST, 291 Daehak-ro, Yuseong-gu, Daejeon 34141, Korea

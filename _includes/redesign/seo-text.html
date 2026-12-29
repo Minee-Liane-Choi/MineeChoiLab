@@ -1,0 +1,32 @@
+{%- comment -%}
+  Sets seo_name, seo_title and seo_desc for _layouts/redesign.html.
+  Pages use their own `description`; member pages and newsletters get one made from
+  their role, keywords or text, so that no two pages share a description.
+{%- endcomment -%}
+{%- assign seo = t.seo -%}
+{%- assign seo_name = page.title -%}
+{%- assign seo_desc = page.description | default: t.description -%}
+{%- if page.ref -%}
+  {%- assign seo_name = seo.pages[page.ref] | default: page.title -%}
+{%- elsif page.collection == "members" -%}
+  {%- assign seo_name = page.name -%}
+  {%- if page.role == "pi" -%}
+    {%- assign seo_name = seo.pi_name -%}
+    {%- assign seo_desc = seo.pi_description -%}
+  {%- else -%}
+    {%- assign seo_role = site.data.redesign_roles[page.role] | default: page.role -%}
+    {%- assign seo_kind = seo.member -%}
+    {%- if page.role == "collabo" or page.role == "partner" -%}{%- assign seo_kind = seo.collaborator -%}
+    {%- elsif seo.alumni_roles contains page.role -%}{%- assign seo_kind = seo.alumni -%}{%- endif -%}
+    {%- capture seo_desc -%}{{ page.name }}, {{ seo_role }} · {{ seo.lab }} {{ seo_kind }}.{% if page.keywords %} {{ page.keywords | join: ", " }}{% endif %}{%- endcapture -%}
+  {%- endif -%}
+{%- elsif page.collection == "posts" -%}
+  {%- assign seo_name = page.title | replace: " !!!", "" | replace: "!!!", "" | replace: " ?", "?" | remove_first: "+ " -%}
+  {%- assign seo_body = content | split: '<article class="doc">' | last | split: "</article>" | first | strip_html | normalize_whitespace | strip | truncate: 110 -%}
+  {%- capture seo_desc -%}{{ seo_name }} · {{ seo.lab }} {{ seo.newsletter }} ({{ page.date | date: "%Y.%m.%d" }}).{% if seo_body != "" %} {{ seo_body }}{% endif %}{%- endcapture -%}
+{%- endif -%}
+{%- if page.ref == "home" -%}
+  {%- assign seo_title = seo.home -%}
+{%- else -%}
+  {%- assign seo_title = seo_name | append: " · " | append: seo.site -%}
+{%- endif -%}

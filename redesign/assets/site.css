@@ -354,7 +354,7 @@ a.card:hover .name b, a.card:focus-visible .name b { text-decoration: underline;
   .logo .icon { height: 36px; }
   .logo .kaist { height: 14px; }
   .logo .wm { font-size: 13px; }
-  .gnb { display: none; position: fixed; top: var(--head); left: 0; right: 0; background: #fff; flex-direction: column; align-items: stretch; gap: 0; padding: 8px 20px 20px; border-top: 1px solid #eee; box-shadow: 0 12px 24px rgba(0,0,0,.08); }
+  .gnb { display: none; position: fixed; top: var(--head); left: 0; right: 0; background: #fff; flex-direction: column; align-items: stretch; gap: 0; padding: 8px 20px 20px; border-top: 1px solid #eee; box-shadow: 0 12px 24px rgba(0,0,0,.08); max-height: calc(100vh - var(--head)); max-height: calc(100dvh - var(--head)); overflow-y: auto; }
   .gnb.open { display: flex; }
   .gnb a { padding: 14px 0; border-bottom: 1px solid #f0f0f0; }
   .gnb a[aria-current="page"] { border-bottom-color: #f0f0f0; }
@@ -363,8 +363,9 @@ a.card:hover .name b, a.card:focus-visible .name b { text-decoration: underline;
   .burger { display: block; }
   .dots { display: none; }
   .full { min-height: 0; }
-  .intro { grid-template-columns: 1fr; }
-  .intro .right { order: -1; min-height: 0; aspect-ratio: 4 / 3; }
+  /* minmax(0, ...): the one-line news titles must not make the page wider than the phone */
+  .intro { grid-template-columns: minmax(0, 1fr); }
+  .intro .right { order: -1; min-height: 0; width: 100%; aspect-ratio: 4 / 3; max-height: 70vh; }
   .intro .left { min-height: 0; }
   .intro .copy { padding-top: 36px; }
   .ticker { gap: 14px; padding: 28px 0; }
@@ -383,14 +384,15 @@ a.card:hover .name b, a.card:focus-visible .name b { text-decoration: underline;
   .team .top { padding-top: 40px; flex-direction: column; align-items: flex-start; }
   .cards { padding-top: 28px; gap: 12px; }
   .cards .card { flex-basis: 160px; }
-  .contact .grid, .contact-grid, .tech, .pi { grid-template-columns: 1fr; gap: 28px; }
-  .contact dl { grid-template-columns: 70px 1fr; }
+  .contact .grid, .contact-grid, .tech, .pi { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .contact dl { grid-template-columns: 70px minmax(0, 1fr); }
   .tech:nth-child(even) .media { order: 0; }
   .tech { padding: 40px 0; }
   .phead { padding: calc(var(--head) + 44px) 0 36px; }
   .sec { padding: 52px 0; }
   .selected, .topic-groups, .affil { grid-template-columns: 1fr; }
-  .pubs-year { grid-template-columns: 1fr; gap: 10px; }
+  .pubs-year { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+  .search { font-size: 16px; } /* iPhones zoom the page in when a field is under 16px */
   .grid-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
   .names { grid-template-columns: 1fr 1fr; }
   .alumni { grid-template-columns: 1fr 1fr; }
